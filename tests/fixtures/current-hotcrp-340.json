@@ -1,0 +1,3620 @@
+{
+  "authors": [
+    {
+      "affiliation": "Beihang University",
+      "email": "mathieulin@buaa.edu.cn",
+      "name": "Zhihao Lin"
+    },
+    {
+      "affiliation": "BeiHang University",
+      "email": "zhoumingyi@buaa.edu.cn",
+      "name": "Mingyi Zhou"
+    },
+    {
+      "affiliation": "Singapore Management University",
+      "email": "zhensuuu@gmail.com",
+      "name": "Zhensu Sun"
+    },
+    {
+      "affiliation": "BeiHang University",
+      "email": "yangyizhuo@buaa.edu.cn",
+      "name": "Yizhuo Yang"
+    },
+    {
+      "affiliation": "Singapore Management University",
+      "email": "davidlo@smu.edu.sg",
+      "name": "David Lo"
+    },
+    {
+      "affiliation": "Beihang University",
+      "email": "lilicoding@ieee.org",
+      "name": "Li Li"
+    }
+  ],
+  "hasPanel": true,
+  "hchLogTail": [
+    "09:19:48DBLP: 查询 Li Li - 近 5 年，最多 50 篇。",
+    "09:19:48OpenAlex: 查询 Li Li - 近 5 年，最多 50 篇。",
+    "09:20:22OpenAlex: 失败 Li Li - OpenAlex author search failed with HTTP 504",
+    "09:20:40DBLP: 失败 Li Li - DBLP author search timed out after 15s",
+    "09:20:40作者 6/6 完成 - 拿到 0 个外部作者画像。",
+    "09:20:40汇总证据 - 正在匹配共同作者和 PC/reviewer 名单。",
+    "09:20:40扫描完成 - 同机构 10 个，共同论文 0 个，待确认 10 个。",
+    "09:20:40完成 - 发现 10 个候选；尚未修改 HotCRP conflict 值。"
+  ],
+  "hchStatus": "完成：10 个候选，等待确认",
+  "pcMembers": [
+    {
+      "affiliation": "Eindhoven University of Technology",
+      "checked": true,
+      "controlType": "select",
+      "name": "Alexander Serebrenik",
+      "uid": "15064"
+    },
+    {
+      "affiliation": "École Polytechnique de Montréal",
+      "checked": true,
+      "controlType": "select",
+      "name": "Foutse Khomh",
+      "uid": "7384"
+    },
+    {
+      "affiliation": "Delft University of Technology",
+      "checked": true,
+      "controlType": "select",
+      "name": "Sebastian Proksch",
+      "uid": "11265"
+    },
+    {
+      "affiliation": "Tel Aviv University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Shahar Maoz",
+      "uid": "6817"
+    },
+    {
+      "affiliation": "CSIRO's Data61 & Australian National University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Zhenchang Xing",
+      "uid": "10402"
+    },
+    {
+      "affiliation": "Bilkent University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Anil Koyuncu",
+      "uid": "36"
+    },
+    {
+      "affiliation": "National University of Singapore",
+      "checked": true,
+      "controlType": "select",
+      "name": "Binhang Qi",
+      "uid": "52"
+    },
+    {
+      "affiliation": "Beijing Jiaotong University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Bo Wang",
+      "uid": "53"
+    },
+    {
+      "affiliation": "Carnegie Mellon University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Bogdan Vasilescu",
+      "uid": "54"
+    },
+    {
+      "affiliation": "North Carolina State University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Bowen Xu",
+      "uid": "4"
+    },
+    {
+      "affiliation": "University of Saskatchewan",
+      "checked": true,
+      "controlType": "select",
+      "name": "Chanchal Roy",
+      "uid": "62"
+    },
+    {
+      "affiliation": "Nanjing University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Chang Xu",
+      "uid": "63"
+    },
+    {
+      "affiliation": "Chongqing University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Chao Liu",
+      "uid": "64"
+    },
+    {
+      "affiliation": "Tencent",
+      "checked": true,
+      "controlType": "select",
+      "name": "Chao Peng",
+      "uid": "65"
+    },
+    {
+      "affiliation": "Monash University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Chetan Arora",
+      "uid": "73"
+    },
+    {
+      "affiliation": "Nanyang Technological University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Chong Wang",
+      "uid": "74"
+    },
+    {
+      "affiliation": "Singapore Management University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Christopher Poskitt",
+      "uid": "75"
+    },
+    {
+      "affiliation": "Nanjing University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Chuanyi Li",
+      "uid": "79"
+    },
+    {
+      "affiliation": "Techinical University of Munich",
+      "checked": true,
+      "controlType": "select",
+      "name": "Chunyang Chen",
+      "uid": "470"
+    },
+    {
+      "affiliation": "Carnegie Mellon University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Claire Le Goues",
+      "uid": "81"
+    },
+    {
+      "affiliation": "Harbin Institute of Technology",
+      "checked": true,
+      "controlType": "select",
+      "name": "Cuiyun Gao",
+      "uid": "468"
+    },
+    {
+      "affiliation": "University of Milano-Bicocca, Italy",
+      "checked": true,
+      "controlType": "select",
+      "name": "Daniela Micucci",
+      "uid": "87"
+    },
+    {
+      "affiliation": "Concordia University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Diego Elias Costa",
+      "uid": "98"
+    },
+    {
+      "affiliation": "Royal Holloway, University of London",
+      "checked": true,
+      "controlType": "select",
+      "name": "DongGyun Han",
+      "uid": "105"
+    },
+    {
+      "affiliation": "Korea University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Dongsun Kim",
+      "uid": "8996"
+    },
+    {
+      "affiliation": "Beihang University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Fang Liu",
+      "uid": "125"
+    },
+    {
+      "affiliation": "Graz University of Technology",
+      "checked": true,
+      "controlType": "select",
+      "name": "Feifei Niu",
+      "uid": "126"
+    },
+    {
+      "affiliation": "University of Salerno",
+      "checked": true,
+      "controlType": "select",
+      "name": "Giuseppe Scanniello",
+      "uid": "137"
+    },
+    {
+      "affiliation": "City University of Hong Kong",
+      "checked": true,
+      "controlType": "select",
+      "name": "Guangdong Bai",
+      "uid": "138"
+    },
+    {
+      "affiliation": "University at Buffalo, SUNY",
+      "checked": true,
+      "controlType": "select",
+      "name": "Haipeng Cai",
+      "uid": "144"
+    },
+    {
+      "affiliation": "Huazhong University of Science and Technology",
+      "checked": true,
+      "controlType": "select",
+      "name": "Haoyu Wang",
+      "uid": "148"
+    },
+    {
+      "affiliation": "Polytechnique Montréal",
+      "checked": true,
+      "controlType": "select",
+      "name": "Heng Li",
+      "uid": "151"
+    },
+    {
+      "affiliation": "University of Sydney",
+      "checked": true,
+      "controlType": "select",
+      "name": "Hong Jin Kang",
+      "uid": "154"
+    },
+    {
+      "affiliation": "University of California at Irvine",
+      "checked": true,
+      "controlType": "select",
+      "name": "Iftekhar Ahmed",
+      "uid": "162"
+    },
+    {
+      "affiliation": "University of Luxembourg",
+      "checked": true,
+      "controlType": "select",
+      "name": "Jacques Klein",
+      "uid": "165"
+    },
+    {
+      "affiliation": "University of Luxembourg, Luxembourg",
+      "checked": true,
+      "controlType": "select",
+      "name": "Jordan Samhi",
+      "uid": "188"
+    },
+    {
+      "affiliation": "Singapore Management University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Jun Sun",
+      "uid": "192"
+    },
+    {
+      "affiliation": "Nanyang Technological University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Kaixuan Li",
+      "uid": "197"
+    },
+    {
+      "affiliation": "Centre for Software Excellence, Huawei Canada",
+      "checked": false,
+      "controlType": "select",
+      "name": "Keheliya Gallaba",
+      "uid": "200"
+    },
+    {
+      "affiliation": "Monash University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Kla Tantithamthavorn",
+      "uid": "473"
+    },
+    {
+      "affiliation": "Beihang University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Lin Shi",
+      "uid": "215"
+    },
+    {
+      "affiliation": "Zhejiang University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Lingfeng Bao",
+      "uid": "216"
+    },
+    {
+      "affiliation": "Singapore Management University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Lingxiao Jiang",
+      "uid": "477"
+    },
+    {
+      "affiliation": "The Chinese University of Hong Kong",
+      "checked": true,
+      "controlType": "select",
+      "name": "Michael Lyu",
+      "uid": "249"
+    },
+    {
+      "affiliation": "Nanjing University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Ming Li",
+      "uid": "255"
+    },
+    {
+      "affiliation": "Singapore Management University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Mingfei Cheng",
+      "uid": "258"
+    },
+    {
+      "affiliation": "RMIT University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Mojtaba Shahin",
+      "uid": "265"
+    },
+    {
+      "affiliation": "Microsoft Research",
+      "checked": true,
+      "controlType": "select",
+      "name": "Nikita Mehrotra",
+      "uid": "269"
+    },
+    {
+      "affiliation": "University of Melbourne",
+      "checked": true,
+      "controlType": "select",
+      "name": "Patanamon Thongtanunam",
+      "uid": "276"
+    },
+    {
+      "affiliation": "Tianjin University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Qiang Hu",
+      "uid": "286"
+    },
+    {
+      "affiliation": "Data61, CSIRO",
+      "checked": true,
+      "controlType": "select",
+      "name": "Qinghua Lu",
+      "uid": "287"
+    },
+    {
+      "affiliation": "North Carolina State University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Rahul Yedida",
+      "uid": "290"
+    },
+    {
+      "affiliation": "Nankai University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Sen Chen",
+      "uid": "317"
+    },
+    {
+      "affiliation": "Nanjing University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shangqing Liu",
+      "uid": "552"
+    },
+    {
+      "affiliation": "National University of Defense Technology",
+      "checked": true,
+      "controlType": "select",
+      "name": "Shangwen Wang",
+      "uid": "318"
+    },
+    {
+      "affiliation": "University of Manitoba",
+      "checked": true,
+      "controlType": "select",
+      "name": "Shaowei Wang",
+      "uid": "321"
+    },
+    {
+      "affiliation": "New York University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Shidong Pan",
+      "uid": "326"
+    },
+    {
+      "affiliation": "Hong Kong University of Science and Technology",
+      "checked": true,
+      "controlType": "select",
+      "name": "Shuai Wang",
+      "uid": "330"
+    },
+    {
+      "affiliation": "Nanjing University of Posts and Telecommunications",
+      "checked": true,
+      "controlType": "select",
+      "name": "Sicong Cao",
+      "uid": "332"
+    },
+    {
+      "affiliation": "Macau University of Science and Technology",
+      "checked": true,
+      "controlType": "select",
+      "name": "Tao Zhang",
+      "uid": "350"
+    },
+    {
+      "affiliation": "University of Luxembourg",
+      "checked": true,
+      "controlType": "select",
+      "name": "Tegawendé F. Bissyandé",
+      "uid": "352"
+    },
+    {
+      "affiliation": "Singapore University of Technology and Design",
+      "checked": true,
+      "controlType": "select",
+      "name": "Thanh Le-Cong",
+      "uid": "354"
+    },
+    {
+      "affiliation": "University of Texas at Dallas",
+      "checked": true,
+      "controlType": "select",
+      "name": "Tien N. Nguyen",
+      "uid": "472"
+    },
+    {
+      "affiliation": "Monash University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Ting Zhang",
+      "uid": "360"
+    },
+    {
+      "affiliation": "University of Connecticut",
+      "checked": true,
+      "controlType": "select",
+      "name": "Tingting Yu",
+      "uid": "362"
+    },
+    {
+      "affiliation": "Huazhong University of Science and Technology",
+      "checked": true,
+      "controlType": "select",
+      "name": "WANG KAILONG",
+      "uid": "506"
+    },
+    {
+      "affiliation": "Blekinge Institute of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Wei Ma",
+      "uid": "524"
+    },
+    {
+      "affiliation": "Nanyang Technological University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Weisong Sun",
+      "uid": "382"
+    },
+    {
+      "affiliation": "Yangzhou University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Xiaobing Sun",
+      "uid": "393"
+    },
+    {
+      "affiliation": "Singapore Management University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Xiaofei Xie",
+      "uid": "395"
+    },
+    {
+      "affiliation": "Zhejiang University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Xiaoxue Ren",
+      "uid": "397"
+    },
+    {
+      "affiliation": "Australian National University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Xiaoyu Sun",
+      "uid": "399"
+    },
+    {
+      "affiliation": "Hong Kong Polytechnic University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Xiapu Luo",
+      "uid": "401"
+    },
+    {
+      "affiliation": "Beihang University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Xin Tan",
+      "uid": "403"
+    },
+    {
+      "affiliation": "Zhejiang University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Xin Xia",
+      "uid": "404"
+    },
+    {
+      "affiliation": "Singapore Management University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Xin Zhou",
+      "uid": "405"
+    },
+    {
+      "affiliation": "Zhejiang University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Xing Hu",
+      "uid": "406"
+    },
+    {
+      "affiliation": "Inria Paris",
+      "checked": true,
+      "controlType": "select",
+      "name": "Xutong Ma",
+      "uid": "409"
+    },
+    {
+      "affiliation": "Chongqing University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Yan Lei",
+      "uid": "412"
+    },
+    {
+      "affiliation": "Huazhong University of Science and Technology",
+      "checked": true,
+      "controlType": "select",
+      "name": "Yanjie Zhao",
+      "uid": "418"
+    },
+    {
+      "affiliation": "Kyushu University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Yasutaka Kamei",
+      "uid": "424"
+    },
+    {
+      "affiliation": "Southern University of Science and Technology",
+      "checked": true,
+      "controlType": "select",
+      "name": "Yepang Liu",
+      "uid": "426"
+    },
+    {
+      "affiliation": "Nanyang Technological University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Yi Li",
+      "uid": "427"
+    },
+    {
+      "affiliation": "Queen's University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Ying Zou",
+      "uid": "475"
+    },
+    {
+      "affiliation": "Singapore Management University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Yintong Huo",
+      "uid": "434"
+    },
+    {
+      "affiliation": "Monash University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Yongqiang Tian",
+      "uid": "435"
+    },
+    {
+      "affiliation": "Queen's University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Yuan Tian",
+      "uid": "439"
+    },
+    {
+      "affiliation": "Institute of Software Chinese Academy of Sciences",
+      "checked": true,
+      "controlType": "select",
+      "name": "Zhe Liu",
+      "uid": "507"
+    },
+    {
+      "affiliation": "Nanjing University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Zhenyu Chen",
+      "uid": "455"
+    },
+    {
+      "affiliation": "Wuhan University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Zhi Jin",
+      "uid": "456"
+    },
+    {
+      "affiliation": "Zhejiang University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Zhipeng Gao",
+      "uid": "459"
+    },
+    {
+      "affiliation": "Zhejiang University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Zhiyuan Wan",
+      "uid": "463"
+    },
+    {
+      "affiliation": "Zhejiang University",
+      "checked": true,
+      "controlType": "select",
+      "name": "Zhongxin Liu",
+      "uid": "464"
+    },
+    {
+      "affiliation": "University of Alberta; Alberta Machine Intelligence...",
+      "checked": true,
+      "controlType": "select",
+      "name": "Zhou Yang",
+      "uid": "465"
+    },
+    {
+      "affiliation": "Delft University of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Andy Zaidman",
+      "uid": "13745"
+    },
+    {
+      "affiliation": "Imperial College London",
+      "checked": false,
+      "controlType": "select",
+      "name": "Dalal Alrajeh",
+      "uid": "14150"
+    },
+    {
+      "affiliation": "Bryn Mawr College",
+      "checked": false,
+      "controlType": "select",
+      "name": "Elizabeth Dinella",
+      "uid": "15065"
+    },
+    {
+      "affiliation": "Carnegie Mellon University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Eunsuk Kang",
+      "uid": "9501"
+    },
+    {
+      "affiliation": "Carnegie Mellon Software Engineering Institute",
+      "checked": false,
+      "controlType": "select",
+      "name": "Grace Lewis",
+      "uid": "15066"
+    },
+    {
+      "affiliation": "Shanghai Jiao Tong University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Hao Zhong",
+      "uid": "5571"
+    },
+    {
+      "affiliation": "Shinshu University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Hideaki Hata",
+      "uid": "7411"
+    },
+    {
+      "affiliation": "Chongqing University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Hongyu Zhang",
+      "uid": "7937"
+    },
+    {
+      "affiliation": "Tulane University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Hridesh Rajan",
+      "uid": "9863"
+    },
+    {
+      "affiliation": "King's College London",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jie Zhang",
+      "uid": "6547"
+    },
+    {
+      "affiliation": "Northeastern University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jonathan Bell",
+      "uid": "9687"
+    },
+    {
+      "affiliation": "Tianjin University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Junjie Chen",
+      "uid": "6287"
+    },
+    {
+      "affiliation": "National University of Singapore",
+      "checked": false,
+      "controlType": "select",
+      "name": "Manuel Rigger",
+      "uid": "5582"
+    },
+    {
+      "affiliation": "UCL and Meta",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mark Harman",
+      "uid": "8670"
+    },
+    {
+      "affiliation": "University of Sannio",
+      "checked": false,
+      "controlType": "select",
+      "name": "Massimiliano (Max) Di Penta",
+      "uid": "10849"
+    },
+    {
+      "affiliation": "City University of New York (CUNY) Hunter College",
+      "checked": false,
+      "controlType": "select",
+      "name": "Raffi Khatchadourian",
+      "uid": "12316"
+    },
+    {
+      "affiliation": "IBM Research",
+      "checked": false,
+      "controlType": "select",
+      "name": "Rangeet Pan",
+      "uid": "5663"
+    },
+    {
+      "affiliation": "Simon Fraser University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Saba Alimadadi",
+      "uid": "15068"
+    },
+    {
+      "affiliation": "Peking University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sergey Mechtaev",
+      "uid": "15069"
+    },
+    {
+      "affiliation": "Universitat Politècnica de València, Spain",
+      "checked": false,
+      "controlType": "select",
+      "name": "Silvia Abrahão",
+      "uid": "15070"
+    },
+    {
+      "affiliation": "Imperial College London",
+      "checked": false,
+      "controlType": "select",
+      "name": "Stefanos Chaliasos",
+      "uid": "6600"
+    },
+    {
+      "affiliation": "Ruhr University Bochum",
+      "checked": false,
+      "controlType": "select",
+      "name": "Thorsten Berger",
+      "uid": "11557"
+    },
+    {
+      "affiliation": "Tsinghua University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yu Jiang",
+      "uid": "8363"
+    },
+    {
+      "affiliation": "University of Central Florida",
+      "checked": false,
+      "controlType": "select",
+      "name": "Aashish Yadavally",
+      "uid": "10"
+    },
+    {
+      "affiliation": "University of Southern Denmark",
+      "checked": false,
+      "controlType": "select",
+      "name": "Abhishek Tiwari",
+      "uid": "11"
+    },
+    {
+      "affiliation": "University of Alberta",
+      "checked": false,
+      "controlType": "select",
+      "name": "Abram Hindle",
+      "uid": "12"
+    },
+    {
+      "affiliation": "Google",
+      "checked": false,
+      "controlType": "select",
+      "name": "Aditya Kanade",
+      "uid": "13"
+    },
+    {
+      "affiliation": "MIT-IBM Watson AI Lab",
+      "checked": false,
+      "controlType": "select",
+      "name": "Adriana Meza Soria",
+      "uid": "14"
+    },
+    {
+      "affiliation": "University of Edinburgh",
+      "checked": false,
+      "controlType": "select",
+      "name": "Adriana Sejfia",
+      "uid": "15"
+    },
+    {
+      "affiliation": "University of Calgary",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ahmad Abdellatif",
+      "uid": "16"
+    },
+    {
+      "affiliation": "Mondragon University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Aitor Arrieta",
+      "uid": "17"
+    },
+    {
+      "affiliation": "University of Edinburgh",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ajitha Rajan",
+      "uid": "18"
+    },
+    {
+      "affiliation": "Auburn University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Akond Rahman",
+      "uid": "12524"
+    },
+    {
+      "affiliation": "University of Seville",
+      "checked": false,
+      "controlType": "select",
+      "name": "Alberto Martin-Lopez",
+      "uid": "19"
+    },
+    {
+      "affiliation": "IMDEA Software Institute",
+      "checked": false,
+      "controlType": "select",
+      "name": "Alessandra Gorla",
+      "uid": "20"
+    },
+    {
+      "affiliation": "University of Catania",
+      "checked": false,
+      "controlType": "select",
+      "name": "Alessandro Midolo",
+      "uid": "21"
+    },
+    {
+      "affiliation": "University of Dublin",
+      "checked": false,
+      "controlType": "select",
+      "name": "Alessio Ferrari",
+      "uid": "22"
+    },
+    {
+      "affiliation": "Northern Arizona University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Alex Groce",
+      "uid": "23"
+    },
+    {
+      "affiliation": "Eindhoven University of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Alexander Nolte",
+      "uid": "24"
+    },
+    {
+      "affiliation": "Technical University of Munich",
+      "checked": false,
+      "controlType": "select",
+      "name": "Alexander Pretschner",
+      "uid": "25"
+    },
+    {
+      "affiliation": "University of Zurich",
+      "checked": false,
+      "controlType": "select",
+      "name": "Alexandra Bugariu",
+      "uid": "26"
+    },
+    {
+      "affiliation": "Faculty of Engineering, University of Porto",
+      "checked": false,
+      "controlType": "select",
+      "name": "Alexandra Mendes",
+      "uid": "27"
+    },
+    {
+      "affiliation": "Kent State University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ali Al-Ramadan",
+      "uid": "28"
+    },
+    {
+      "affiliation": "Auburn University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ali Ghanbari",
+      "uid": "29"
+    },
+    {
+      "affiliation": "The Open University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Amel Bennaceur",
+      "uid": "483"
+    },
+    {
+      "affiliation": "Wayne State University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Amiangshu Bosu",
+      "uid": "30"
+    },
+    {
+      "affiliation": "New York Institute of Technology - Vancouver Campus",
+      "checked": false,
+      "controlType": "select",
+      "name": "Amin Milani Fard",
+      "uid": "31"
+    },
+    {
+      "affiliation": "University of Salerno",
+      "checked": false,
+      "controlType": "select",
+      "name": "Andrea De Lucia",
+      "uid": "32"
+    },
+    {
+      "affiliation": "University of Sannio",
+      "checked": false,
+      "controlType": "select",
+      "name": "Andrea Di Sorbo",
+      "uid": "33"
+    },
+    {
+      "affiliation": "Technical University of Munich, fortiss",
+      "checked": false,
+      "controlType": "select",
+      "name": "Andrea Stocco",
+      "uid": "34"
+    },
+    {
+      "affiliation": "The Open University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Andrea Zisman",
+      "uid": "9"
+    },
+    {
+      "affiliation": "Carnegie Mellon University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Andrew Begel",
+      "uid": "481"
+    },
+    {
+      "affiliation": "Saint Louis University, Missouri",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ankit Agrawal",
+      "uid": "37"
+    },
+    {
+      "affiliation": "University of Salerno",
+      "checked": false,
+      "controlType": "select",
+      "name": "Antonio Della Porta",
+      "uid": "38"
+    },
+    {
+      "affiliation": "William and Mary, USA",
+      "checked": false,
+      "controlType": "select",
+      "name": "Antonio Mastropaolo",
+      "uid": "39"
+    },
+    {
+      "affiliation": "Delft University of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Arie van Deursen",
+      "uid": "40"
+    },
+    {
+      "affiliation": "University of São Paulo",
+      "checked": false,
+      "controlType": "select",
+      "name": "Arthur Pilone",
+      "uid": "41"
+    },
+    {
+      "affiliation": "University of Tennessee",
+      "checked": false,
+      "controlType": "select",
+      "name": "Audris Mockus",
+      "uid": "42"
+    },
+    {
+      "affiliation": "University of Texas at Austin",
+      "checked": false,
+      "controlType": "select",
+      "name": "August Shi",
+      "uid": "43"
+    },
+    {
+      "affiliation": "University of Illinois Chicago",
+      "checked": false,
+      "controlType": "select",
+      "name": "Austin Mordahl",
+      "uid": "44"
+    },
+    {
+      "affiliation": "McGill University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Avinash Bhat",
+      "uid": "45"
+    },
+    {
+      "affiliation": "University of Bristol",
+      "checked": false,
+      "controlType": "select",
+      "name": "Awais Rashid",
+      "uid": "46"
+    },
+    {
+      "affiliation": "Istanbul Technical University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ayse Tosun",
+      "uid": "47"
+    },
+    {
+      "affiliation": "Columbia University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Baishakhi Ray",
+      "uid": "48"
+    },
+    {
+      "affiliation": "Universität Stuttgart",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ben Hermann",
+      "uid": "49"
+    },
+    {
+      "affiliation": "Colorado State University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Bianca Trinkenreich",
+      "uid": "50"
+    },
+    {
+      "affiliation": "Fudan University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Bihuan Chen",
+      "uid": "51"
+    },
+    {
+      "affiliation": "University of Nebraska–Lincoln",
+      "checked": false,
+      "controlType": "select",
+      "name": "Bonita Sharif",
+      "uid": "55"
+    },
+    {
+      "affiliation": "Hong Kong University of Science and Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Bowen Zhang",
+      "uid": "56"
+    },
+    {
+      "affiliation": "Carnegie Mellon University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Bradley Schmerl",
+      "uid": "5388"
+    },
+    {
+      "affiliation": "University of Campinas",
+      "checked": false,
+      "controlType": "select",
+      "name": "Bruno Cafeo",
+      "uid": "58"
+    },
+    {
+      "affiliation": "Delft University of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Burcu Kulahcioglu Ozkan",
+      "uid": "59"
+    },
+    {
+      "affiliation": "Microsoft",
+      "checked": false,
+      "controlType": "select",
+      "name": "Cen Zhang",
+      "uid": "60"
+    },
+    {
+      "affiliation": "Mahidol University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Chaiyong Ragkhitwetsagul",
+      "uid": "531"
+    },
+    {
+      "affiliation": "Tianjin University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Chen Yang",
+      "uid": "66"
+    },
+    {
+      "affiliation": "East China Normal University, Shanghai Innovation Institute",
+      "checked": false,
+      "controlType": "select",
+      "name": "Chengcheng Wan",
+      "uid": "67"
+    },
+    {
+      "affiliation": "University of Waterloo",
+      "checked": false,
+      "controlType": "select",
+      "name": "Chengnian Sun",
+      "uid": "68"
+    },
+    {
+      "affiliation": "National University of Singapore",
+      "checked": false,
+      "controlType": "select",
+      "name": "Chengpeng Wang",
+      "uid": "69"
+    },
+    {
+      "affiliation": "Nankai University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Chengwei Liu",
+      "uid": "70"
+    },
+    {
+      "affiliation": "Loughborough University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Chengyu Zhang",
+      "uid": "71"
+    },
+    {
+      "affiliation": "Xidian University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Chenxi Zhang",
+      "uid": "72"
+    },
+    {
+      "affiliation": "Carnegie Mellon University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Christian Kästner",
+      "uid": "77"
+    },
+    {
+      "affiliation": "University of Athens",
+      "checked": false,
+      "controlType": "select",
+      "name": "Christos Tsigkanos",
+      "uid": "78"
+    },
+    {
+      "affiliation": "Nanjing University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Chunrong Fang",
+      "uid": "80"
+    },
+    {
+      "affiliation": "Johannes Kepler University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Claudio Di Sipio",
+      "uid": "82"
+    },
+    {
+      "affiliation": "University of Notre Dame",
+      "checked": false,
+      "controlType": "select",
+      "name": "Collin McMillan",
+      "uid": "83"
+    },
+    {
+      "affiliation": "Hong Kong University of Science and Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Congying Xu",
+      "uid": "84"
+    },
+    {
+      "affiliation": "University of Alberta",
+      "checked": false,
+      "controlType": "select",
+      "name": "Cor-Paul Bezemer",
+      "uid": "85"
+    },
+    {
+      "affiliation": "University of Groningen",
+      "checked": false,
+      "controlType": "select",
+      "name": "Daniel Feitosa",
+      "uid": "86"
+    },
+    {
+      "affiliation": "Meta",
+      "checked": false,
+      "controlType": "select",
+      "name": "Danning Xie",
+      "uid": "88"
+    },
+    {
+      "affiliation": "University of Salerno",
+      "checked": false,
+      "controlType": "select",
+      "name": "Dario Di Nucci",
+      "uid": "89"
+    },
+    {
+      "affiliation": "Federal University of Maranhão",
+      "checked": false,
+      "controlType": "select",
+      "name": "Davi Viana",
+      "uid": "90"
+    },
+    {
+      "affiliation": "Unaffiliated",
+      "checked": false,
+      "controlType": "select",
+      "name": "David Shriver",
+      "uid": "91"
+    },
+    {
+      "affiliation": "University of L'Aquila",
+      "checked": false,
+      "controlType": "select",
+      "name": "Davide Di Ruscio",
+      "uid": "92"
+    },
+    {
+      "affiliation": "University of Rome Tor Vergata, Italy",
+      "checked": false,
+      "controlType": "select",
+      "name": "Davide Falessi",
+      "uid": "93"
+    },
+    {
+      "affiliation": "Blekinge Institute of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Davide Fucci",
+      "uid": "94"
+    },
+    {
+      "affiliation": "University of California Irvine",
+      "checked": false,
+      "controlType": "select",
+      "name": "Daye Nam",
+      "uid": "95"
+    },
+    {
+      "affiliation": "Microsoft",
+      "checked": false,
+      "controlType": "select",
+      "name": "Dayi Lin",
+      "uid": "96"
+    },
+    {
+      "affiliation": "Zhejiang University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Dehai Zhao",
+      "uid": "97"
+    },
+    {
+      "affiliation": "William & Mary",
+      "checked": false,
+      "controlType": "select",
+      "name": "Denys Poshyvanyk",
+      "uid": "471"
+    },
+    {
+      "affiliation": "University of Tartu",
+      "checked": false,
+      "controlType": "select",
+      "name": "Dietmar Pfahl",
+      "uid": "99"
+    },
+    {
+      "affiliation": "University of Athens",
+      "checked": false,
+      "controlType": "select",
+      "name": "Dimitris Mitropoulos",
+      "uid": "100"
+    },
+    {
+      "affiliation": "Athens University of Economics and Business & Delft...",
+      "checked": false,
+      "controlType": "select",
+      "name": "Diomidis Spinellis",
+      "uid": "101"
+    },
+    {
+      "affiliation": "CNRS, IRISA, University of Rennes",
+      "checked": false,
+      "controlType": "select",
+      "name": "Djamel Eddine Khelladi",
+      "uid": "102"
+    },
+    {
+      "affiliation": "University of Luxembourg",
+      "checked": false,
+      "controlType": "select",
+      "name": "Domenico Bianculli",
+      "uid": "478"
+    },
+    {
+      "affiliation": "Universität Stuttgart",
+      "checked": false,
+      "controlType": "select",
+      "name": "Dominik Helm",
+      "uid": "103"
+    },
+    {
+      "affiliation": "University of Manchester",
+      "checked": false,
+      "controlType": "select",
+      "name": "Dominik Winterer",
+      "uid": "5783"
+    },
+    {
+      "affiliation": "University of Sheffield",
+      "checked": false,
+      "controlType": "select",
+      "name": "Donghwan Shin",
+      "uid": "106"
+    },
+    {
+      "affiliation": "Microsoft",
+      "checked": false,
+      "controlType": "select",
+      "name": "Dongmei Zhang",
+      "uid": "2"
+    },
+    {
+      "affiliation": "Independent Researcher",
+      "checked": false,
+      "controlType": "select",
+      "name": "Eduardo Fernandes",
+      "uid": "108"
+    },
+    {
+      "affiliation": "University of SÃ£o Paulo",
+      "checked": false,
+      "controlType": "select",
+      "name": "Elisa Yumi Nakagawa",
+      "uid": "109"
+    },
+    {
+      "affiliation": "Politecnico di Milano",
+      "checked": false,
+      "controlType": "select",
+      "name": "Elisabetta Di Nitto",
+      "uid": "110"
+    },
+    {
+      "affiliation": "University of Molise",
+      "checked": false,
+      "controlType": "select",
+      "name": "Emanuela Guglielmi",
+      "uid": "111"
+    },
+    {
+      "affiliation": "University of California, San Diego",
+      "checked": false,
+      "controlType": "select",
+      "name": "Emily First",
+      "uid": "113"
+    },
+    {
+      "affiliation": "Vrije Universiteit Amsterdam",
+      "checked": false,
+      "controlType": "select",
+      "name": "Emitzá Guzmán",
+      "uid": "114"
+    },
+    {
+      "affiliation": "Bilkent University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Eray Tüzün",
+      "uid": "115"
+    },
+    {
+      "affiliation": "Heinz Nixdorf Institut, Paderborn University and Fraunhofer...",
+      "checked": false,
+      "controlType": "select",
+      "name": "Eric Bodden",
+      "uid": "116"
+    },
+    {
+      "affiliation": "Singapore University of Technology and Design",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ezekiel Soremekun",
+      "uid": "117"
+    },
+    {
+      "affiliation": "Utrecht University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Fabiano Dalpiaz",
+      "uid": "118"
+    },
+    {
+      "affiliation": "University of Trento; Vrije Universiteit Amsterdam",
+      "checked": false,
+      "controlType": "select",
+      "name": "Fabio Massacci",
+      "uid": "119"
+    },
+    {
+      "affiliation": "University of Salerno",
+      "checked": false,
+      "controlType": "select",
+      "name": "Fabio Palomba",
+      "uid": "120"
+    },
+    {
+      "affiliation": "École de Technologie Supérieure",
+      "checked": false,
+      "controlType": "select",
+      "name": "Fabio Petrillo",
+      "uid": "121"
+    },
+    {
+      "affiliation": "Colorado State University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Fabio Santos",
+      "uid": "122"
+    },
+    {
+      "affiliation": "University of Luxembourg",
+      "checked": false,
+      "controlType": "select",
+      "name": "Fabrizio Pastore",
+      "uid": "123"
+    },
+    {
+      "affiliation": "University of Toronto",
+      "checked": false,
+      "controlType": "select",
+      "name": "Fan Long",
+      "uid": "124"
+    },
+    {
+      "affiliation": "University College London",
+      "checked": false,
+      "controlType": "select",
+      "name": "Federica Sarro",
+      "uid": "474"
+    },
+    {
+      "affiliation": "Queen's University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Filipe Roseiro Cogo",
+      "uid": "5390"
+    },
+    {
+      "affiliation": "University of Sannio, Italy",
+      "checked": false,
+      "controlType": "select",
+      "name": "Fiorella Zampetti",
+      "uid": "128"
+    },
+    {
+      "affiliation": "University of Michigan at Dearborn",
+      "checked": false,
+      "controlType": "select",
+      "name": "Foyzul Hassan",
+      "uid": "129"
+    },
+    {
+      "affiliation": "Universidad de Sevilla",
+      "checked": false,
+      "controlType": "select",
+      "name": "Francisco Javier Cavero",
+      "uid": "130"
+    },
+    {
+      "affiliation": "National Institute of Informatics",
+      "checked": false,
+      "controlType": "select",
+      "name": "Fuyuki Ishikawa",
+      "uid": "131"
+    },
+    {
+      "affiliation": "Columbia University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Gail Kaiser",
+      "uid": "132"
+    },
+    {
+      "affiliation": "University of Brasília",
+      "checked": false,
+      "controlType": "select",
+      "name": "Genaína Nunes Rodrigues",
+      "uid": "133"
+    },
+    {
+      "affiliation": "Fonds de la Recherche Scientifique - FNRS & University of...",
+      "checked": false,
+      "controlType": "select",
+      "name": "Gilles Perrouin",
+      "uid": "134"
+    },
+    {
+      "affiliation": "University of L'Aquila",
+      "checked": false,
+      "controlType": "select",
+      "name": "Giordano d'Aloisio",
+      "uid": "135"
+    },
+    {
+      "affiliation": "University of MIlano-Bicocca",
+      "checked": false,
+      "controlType": "select",
+      "name": "Giovanni Denaro",
+      "uid": "136"
+    },
+    {
+      "affiliation": "University of St. Gallen",
+      "checked": false,
+      "controlType": "select",
+      "name": "Guido Salvaneschi",
+      "uid": "139"
+    },
+    {
+      "affiliation": "University of Glasgow",
+      "checked": false,
+      "controlType": "select",
+      "name": "Gül Calikli",
+      "uid": "140"
+    },
+    {
+      "affiliation": "University of Queensland",
+      "checked": false,
+      "controlType": "select",
+      "name": "Guowei Yang",
+      "uid": "141"
+    },
+    {
+      "affiliation": "Queen's University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Gustavo Ansaldi Oliva",
+      "uid": "142"
+    },
+    {
+      "affiliation": "York University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Hadi Hemmati",
+      "uid": "143"
+    },
+    {
+      "affiliation": "University of Nebraska-Lincoln",
+      "checked": false,
+      "controlType": "select",
+      "name": "Hamid Bagheri",
+      "uid": "145"
+    },
+    {
+      "affiliation": "Queen's University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Hao Li",
+      "uid": "146"
+    },
+    {
+      "affiliation": "Aalto University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Haoye Tian",
+      "uid": "147"
+    },
+    {
+      "affiliation": "University College London",
+      "checked": false,
+      "controlType": "select",
+      "name": "He Ye",
+      "uid": "149"
+    },
+    {
+      "affiliation": "King's College London",
+      "checked": false,
+      "controlType": "select",
+      "name": "Héctor D. Menéndez",
+      "uid": "150"
+    },
+    {
+      "affiliation": "University of L'Aquila",
+      "checked": false,
+      "controlType": "select",
+      "name": "Henry Muccini",
+      "uid": "152"
+    },
+    {
+      "affiliation": "Waseda University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Hironori Washizaki",
+      "uid": "153"
+    },
+    {
+      "affiliation": "Carnegie Mellon University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Hongbo Fang",
+      "uid": "155"
+    },
+    {
+      "affiliation": "Swinburne University of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Huai Liu",
+      "uid": "156"
+    },
+    {
+      "affiliation": "The University of Sydney",
+      "checked": false,
+      "controlType": "select",
+      "name": "Huaming Chen",
+      "uid": "157"
+    },
+    {
+      "affiliation": "Beijing Institute of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Hui Liu",
+      "uid": "158"
+    },
+    {
+      "affiliation": "Northwestern University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Huilian Sophie Qiu",
+      "uid": "159"
+    },
+    {
+      "affiliation": "York University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Hung Viet Pham",
+      "uid": "160"
+    },
+    {
+      "affiliation": "RMIT University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Huong Ha",
+      "uid": "161"
+    },
+    {
+      "affiliation": "Northern Arizona University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Igor Steinmacher",
+      "uid": "15067"
+    },
+    {
+      "affiliation": "Indian Institute of Technology Kanpur",
+      "checked": false,
+      "controlType": "select",
+      "name": "Indranil Saha",
+      "uid": "163"
+    },
+    {
+      "affiliation": "University College Cork",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ita Ryan",
+      "uid": "164"
+    },
+    {
+      "affiliation": "Purdue University",
+      "checked": false,
+      "controlType": "select",
+      "name": "James C. Davis",
+      "uid": "166"
+    },
+    {
+      "affiliation": "XITASO GmbH",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jan-Philipp Steghöfer",
+      "uid": "169"
+    },
+    {
+      "affiliation": "University of Notre Dame",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jane Cleland-Huang",
+      "uid": "167"
+    },
+    {
+      "affiliation": "Chemnitz University of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Janet SIegmund",
+      "uid": "168"
+    },
+    {
+      "affiliation": "University of Gothenburg",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jennifer Horkoff",
+      "uid": "482"
+    },
+    {
+      "affiliation": "Universidad Rey Juan Carlos",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jesus M. Gonzalez-Barahona",
+      "uid": "170"
+    },
+    {
+      "affiliation": "National University of Defense Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ji Wang",
+      "uid": "171"
+    },
+    {
+      "affiliation": "Tsinghua University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jia Li",
+      "uid": "172"
+    },
+    {
+      "affiliation": "Tianjin University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jiajun Jiang",
+      "uid": "173"
+    },
+    {
+      "affiliation": "Harbin Institute of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jiakun Liu",
+      "uid": "174"
+    },
+    {
+      "affiliation": "Hong Kong University of Science and Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jialun Cao",
+      "uid": "175"
+    },
+    {
+      "affiliation": "Institute of Software, Chinese Academy of Sciences;...",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jian Zhang",
+      "uid": "176"
+    },
+    {
+      "affiliation": "Kyushu University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jianjun Zhao",
+      "uid": "177"
+    },
+    {
+      "affiliation": "Michigan Technological University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jie Wu",
+      "uid": "555"
+    },
+    {
+      "affiliation": "CSIRO",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jieshan Chen",
+      "uid": "5393"
+    },
+    {
+      "affiliation": "Korea University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jihyeok Park",
+      "uid": "179"
+    },
+    {
+      "affiliation": "Zhejiang University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jingyi Wang",
+      "uid": "180"
+    },
+    {
+      "affiliation": "Norwegian University of Science and Technology (NTNU)",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jingyue Li",
+      "uid": "181"
+    },
+    {
+      "affiliation": "King's College London",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jingzhi Gong",
+      "uid": "182"
+    },
+    {
+      "affiliation": "Università della Svizzera italiana",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jinhan Kim",
+      "uid": "183"
+    },
+    {
+      "affiliation": "Concordia University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jinqiu Yang",
+      "uid": "184"
+    },
+    {
+      "affiliation": "University of Notre Dame",
+      "checked": false,
+      "controlType": "select",
+      "name": "Joanna Cecilia da Silva Santos",
+      "uid": "8"
+    },
+    {
+      "affiliation": "INESC-ID and Faculty of Engineering, University of Porto",
+      "checked": false,
+      "controlType": "select",
+      "name": "João F. Ferreira",
+      "uid": "185"
+    },
+    {
+      "affiliation": "New York University and University of Alberta",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jocelyn Qiaochu Chen",
+      "uid": "186"
+    },
+    {
+      "affiliation": "UNIST",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jooyong Yi",
+      "uid": "187"
+    },
+    {
+      "affiliation": "Google",
+      "checked": false,
+      "controlType": "select",
+      "name": "José Cambronero",
+      "uid": "189"
+    },
+    {
+      "affiliation": "University of California, Irvine",
+      "checked": false,
+      "controlType": "select",
+      "name": "Joshua Garcia",
+      "uid": "190"
+    },
+    {
+      "affiliation": "University of Massachusetts at Amherst",
+      "checked": false,
+      "controlType": "select",
+      "name": "Juan Zhai",
+      "uid": "191"
+    },
+    {
+      "affiliation": "Microsoft Research",
+      "checked": false,
+      "controlType": "select",
+      "name": "Jue Zhang",
+      "uid": "538"
+    },
+    {
+      "affiliation": "Institute of Software, Chinese Academy of Sciences",
+      "checked": false,
+      "controlType": "select",
+      "name": "Junjie Wang",
+      "uid": "193"
+    },
+    {
+      "affiliation": "University of L'Aquila",
+      "checked": false,
+      "controlType": "select",
+      "name": "Juri Di Rocco",
+      "uid": "194"
+    },
+    {
+      "affiliation": "Tongji University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Kaifeng Huang",
+      "uid": "195"
+    },
+    {
+      "affiliation": "NYU Abu Dhabi",
+      "checked": false,
+      "controlType": "select",
+      "name": "Karim Ali",
+      "uid": "198"
+    },
+    {
+      "affiliation": "IIIT Hyderabad",
+      "checked": false,
+      "controlType": "select",
+      "name": "Karthik Vaidhyanathan",
+      "uid": "199"
+    },
+    {
+      "affiliation": "University of Auckland",
+      "checked": false,
+      "controlType": "select",
+      "name": "Kelly Blincoe",
+      "uid": "201"
+    },
+    {
+      "affiliation": "The University of Chicago",
+      "checked": false,
+      "controlType": "select",
+      "name": "Kexin Pei",
+      "uid": "202"
+    },
+    {
+      "affiliation": "University of Zurich",
+      "checked": false,
+      "controlType": "select",
+      "name": "Konstantinos Kitsios",
+      "uid": "203"
+    },
+    {
+      "affiliation": "Virginia Commonwealth University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Kosta Damevski",
+      "uid": "204"
+    },
+    {
+      "affiliation": "UC Berkeley",
+      "checked": false,
+      "controlType": "select",
+      "name": "Koushik Sen",
+      "uid": "205"
+    },
+    {
+      "affiliation": "Syracuse University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Kristopher Micinski",
+      "uid": "206"
+    },
+    {
+      "affiliation": "North Carolina State University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Laurie Williams",
+      "uid": "207"
+    },
+    {
+      "affiliation": "University of Birmingham",
+      "checked": false,
+      "controlType": "select",
+      "name": "Leandro Minku",
+      "uid": "208"
+    },
+    {
+      "affiliation": "Wroclaw University of Science and Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Lech Madeyski",
+      "uid": "209"
+    },
+    {
+      "affiliation": "Nanjing University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Lei Bu",
+      "uid": "210"
+    },
+    {
+      "affiliation": "The University of Tokyo & University of Alberta",
+      "checked": false,
+      "controlType": "select",
+      "name": "Lei Ma",
+      "uid": "211"
+    },
+    {
+      "affiliation": "Federal University of Pernambuco",
+      "checked": false,
+      "controlType": "select",
+      "name": "Leopoldo Teixeira",
+      "uid": "212"
+    },
+    {
+      "affiliation": "McGill University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Lili Wei",
+      "uid": "214"
+    },
+    {
+      "affiliation": "ClioAssist GmbH",
+      "checked": false,
+      "controlType": "select",
+      "name": "Linghui Luo",
+      "uid": "217"
+    },
+    {
+      "affiliation": "University of Guelph",
+      "checked": false,
+      "controlType": "select",
+      "name": "Lizhi Liao",
+      "uid": "218"
+    },
+    {
+      "affiliation": "the Hong Kong University of Science and Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Lu Liu",
+      "uid": "554"
+    },
+    {
+      "affiliation": "University of St. Gallen",
+      "checked": false,
+      "controlType": "select",
+      "name": "Luca Di Grazia",
+      "uid": "220"
+    },
+    {
+      "affiliation": "University of L'Aquila",
+      "checked": false,
+      "controlType": "select",
+      "name": "Luca Traini",
+      "uid": "221"
+    },
+    {
+      "affiliation": "Politecnico di Milano",
+      "checked": false,
+      "controlType": "select",
+      "name": "Luciano Baresi",
+      "uid": "476"
+    },
+    {
+      "affiliation": "University of Calgary",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mahmoud Alfadel",
+      "uid": "222"
+    },
+    {
+      "affiliation": "York University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Maleknaz Nayebi",
+      "uid": "223"
+    },
+    {
+      "affiliation": "Delft University of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Maliheh Izadi",
+      "uid": "224"
+    },
+    {
+      "affiliation": "Bergische Universität Wuppertal",
+      "checked": false,
+      "controlType": "select",
+      "name": "Malte Mues",
+      "uid": "225"
+    },
+    {
+      "affiliation": "IBM",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mandana Vaziri",
+      "uid": "226"
+    },
+    {
+      "affiliation": "Oregon State University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Manish Motwani",
+      "uid": "227"
+    },
+    {
+      "affiliation": "University of California at Riverside",
+      "checked": false,
+      "controlType": "select",
+      "name": "Manu Sridharan",
+      "uid": "228"
+    },
+    {
+      "affiliation": "Max Planck Institute for Security and Privacy",
+      "checked": false,
+      "controlType": "select",
+      "name": "Marcel Böhme",
+      "uid": "533"
+    },
+    {
+      "affiliation": "University of L'Aquila",
+      "checked": false,
+      "controlType": "select",
+      "name": "Marco Autili",
+      "uid": "230"
+    },
+    {
+      "affiliation": "Pontifical Catholic University of Rio de Janeiro (PUC-Rio)",
+      "checked": false,
+      "controlType": "select",
+      "name": "Marcos Kalinowski",
+      "uid": "231"
+    },
+    {
+      "affiliation": "National and Kapodistrian University of Athens",
+      "checked": false,
+      "controlType": "select",
+      "name": "Maria Kechagia",
+      "uid": "232"
+    },
+    {
+      "affiliation": "RMIT University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Maria Spichkova",
+      "uid": "233"
+    },
+    {
+      "affiliation": "University of British Columbia",
+      "checked": false,
+      "controlType": "select",
+      "name": "Marie Salomon",
+      "uid": "234"
+    },
+    {
+      "affiliation": "University College Dublin",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mark Meng",
+      "uid": "235"
+    },
+    {
+      "affiliation": "MIT",
+      "checked": false,
+      "controlType": "select",
+      "name": "Martin Rinard",
+      "uid": "236"
+    },
+    {
+      "affiliation": "Dalhousie University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Masud Rahman",
+      "uid": "237"
+    },
+    {
+      "affiliation": "CISPA Helmholtz Center for Information Security",
+      "checked": false,
+      "controlType": "select",
+      "name": "Masudul Hasan Masud Bhuiyan",
+      "uid": "238"
+    },
+    {
+      "affiliation": "University of Canterbury",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mathieu Nassif",
+      "uid": "239"
+    },
+    {
+      "affiliation": "University of St. Gallen and Università della Svizzera...",
+      "checked": false,
+      "controlType": "select",
+      "name": "Matteo Biagiola",
+      "uid": "240"
+    },
+    {
+      "affiliation": "Politecnico di Milano",
+      "checked": false,
+      "controlType": "select",
+      "name": "Matteo Camilli",
+      "uid": "241"
+    },
+    {
+      "affiliation": "Ubisoft",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mattie Nejati",
+      "uid": "242"
+    },
+    {
+      "affiliation": "University of Luxembourg, Luxembourg",
+      "checked": false,
+      "controlType": "select",
+      "name": "Maxime Cordy",
+      "uid": "243"
+    },
+    {
+      "affiliation": "The University of Alabama",
+      "checked": false,
+      "controlType": "select",
+      "name": "Md Rayhanur Rahman",
+      "uid": "292"
+    },
+    {
+      "affiliation": "Dalhousie University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mehil Shah",
+      "uid": "244"
+    },
+    {
+      "affiliation": "University of Waterloo",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mei Nagappan",
+      "uid": "245"
+    },
+    {
+      "affiliation": "Missouri University of Science and Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mia Mohammad Imran",
+      "uid": "246"
+    },
+    {
+      "affiliation": "University of Washington",
+      "checked": false,
+      "controlType": "select",
+      "name": "Michael Ernst",
+      "uid": "247"
+    },
+    {
+      "affiliation": "University of Melbourne",
+      "checked": false,
+      "controlType": "select",
+      "name": "Michael Fu",
+      "uid": "248"
+    },
+    {
+      "affiliation": "CISPA Helmholtz Center for Information Security",
+      "checked": false,
+      "controlType": "select",
+      "name": "Michael Pradel",
+      "uid": "250"
+    },
+    {
+      "affiliation": "University of Innsbruck",
+      "checked": false,
+      "controlType": "select",
+      "name": "Michael Vierhauser",
+      "uid": "251"
+    },
+    {
+      "affiliation": "UNIST",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mijung Kim",
+      "uid": "252"
+    },
+    {
+      "affiliation": "Amazon",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mike Whalen",
+      "uid": "253"
+    },
+    {
+      "affiliation": "Xi'an Jiaotong University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ming Fan",
+      "uid": "254"
+    },
+    {
+      "affiliation": "Huazhong University of Science and Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ming Wen",
+      "uid": "256"
+    },
+    {
+      "affiliation": "Tsinghua University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ming Yan",
+      "uid": "257"
+    },
+    {
+      "affiliation": "Peking University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Minghui Zhou",
+      "uid": "259"
+    },
+    {
+      "affiliation": "Nanjing University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Minxue Pan",
+      "uid": "260"
+    },
+    {
+      "affiliation": "Chalmers University of Technology and University of...",
+      "checked": false,
+      "controlType": "select",
+      "name": "Miroslaw Staron",
+      "uid": "261"
+    },
+    {
+      "affiliation": "Polytechnique Montréal",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mohammad Hamdaqa",
+      "uid": "262"
+    },
+    {
+      "affiliation": "King's College London",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mohammad Reza Mousavi",
+      "uid": "263"
+    },
+    {
+      "affiliation": "ETS Montreal, University of Quebec",
+      "checked": false,
+      "controlType": "select",
+      "name": "Mohammed Sayagh",
+      "uid": "264"
+    },
+    {
+      "affiliation": "Meta",
+      "checked": false,
+      "controlType": "select",
+      "name": "Moritz Beller",
+      "uid": "266"
+    },
+    {
+      "affiliation": "Iowa State University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Myra B. Cohen",
+      "uid": "267"
+    },
+    {
+      "affiliation": "University of Victoria",
+      "checked": false,
+      "controlType": "select",
+      "name": "Neil Ernst",
+      "uid": "480"
+    },
+    {
+      "affiliation": "University of Bari",
+      "checked": false,
+      "controlType": "select",
+      "name": "Nicole Novielli",
+      "uid": "268"
+    },
+    {
+      "affiliation": "Athens University of Economics and Business & National...",
+      "checked": false,
+      "controlType": "select",
+      "name": "Nikolaos Alexopoulos",
+      "uid": "270"
+    },
+    {
+      "affiliation": "Hong Kong Polytechnic University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ningyu He",
+      "uid": "271"
+    },
+    {
+      "affiliation": "William & Mary",
+      "checked": false,
+      "controlType": "select",
+      "name": "Oscar Chaparro",
+      "uid": "272"
+    },
+    {
+      "affiliation": "Clemson University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Paige Rodeghero",
+      "uid": "273"
+    },
+    {
+      "affiliation": "University of L'Aquila",
+      "checked": false,
+      "controlType": "select",
+      "name": "Paola Iverardi",
+      "uid": "274"
+    },
+    {
+      "affiliation": "National Institute of Informatics",
+      "checked": false,
+      "controlType": "select",
+      "name": "Paolo Arcaini",
+      "uid": "275"
+    },
+    {
+      "affiliation": "University of Groningen",
+      "checked": false,
+      "controlType": "select",
+      "name": "Paris Avgeriou",
+      "uid": "479"
+    },
+    {
+      "affiliation": "Federal University of Mato Grosso do Sul (UFMS)",
+      "checked": false,
+      "controlType": "select",
+      "name": "Patrícia G. F. Matsubara",
+      "uid": "277"
+    },
+    {
+      "affiliation": "Gran Sasso Science Institute",
+      "checked": false,
+      "controlType": "select",
+      "name": "Patrizio Pelliccione",
+      "uid": "278"
+    },
+    {
+      "affiliation": "WuHan University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Peng Liang",
+      "uid": "279"
+    },
+    {
+      "affiliation": "University of Waterloo",
+      "checked": false,
+      "controlType": "select",
+      "name": "Pengyu Nie",
+      "uid": "280"
+    },
+    {
+      "affiliation": "University of Kansas",
+      "checked": false,
+      "controlType": "select",
+      "name": "Perry Alexander",
+      "uid": "281"
+    },
+    {
+      "affiliation": "Diffblue Ltd",
+      "checked": false,
+      "controlType": "select",
+      "name": "Peter Schrammel",
+      "uid": "282"
+    },
+    {
+      "affiliation": "University of South Carolina",
+      "checked": false,
+      "controlType": "select",
+      "name": "Pooyan Jamshidi",
+      "uid": "283"
+    },
+    {
+      "affiliation": "University of California, Davis",
+      "checked": false,
+      "controlType": "select",
+      "name": "Prem Devanbu",
+      "uid": "284"
+    },
+    {
+      "affiliation": "Institute of Science Tokyo",
+      "checked": false,
+      "controlType": "select",
+      "name": "Profir-Petru Pârțachi",
+      "uid": "285"
+    },
+    {
+      "affiliation": "Microsoft",
+      "checked": false,
+      "controlType": "select",
+      "name": "Qingwei Lin",
+      "uid": "469"
+    },
+    {
+      "affiliation": "Nanjing University of Science and Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Quanjun Zhang",
+      "uid": "288"
+    },
+    {
+      "affiliation": "Universidad Rey Juan Carlos",
+      "checked": false,
+      "controlType": "select",
+      "name": "Rafael Capilla",
+      "uid": "289"
+    },
+    {
+      "affiliation": "Amazon",
+      "checked": false,
+      "controlType": "select",
+      "name": "Rajdeep Mukherjee",
+      "uid": "291"
+    },
+    {
+      "affiliation": "University of Illinois at Urbana-Champaign",
+      "checked": false,
+      "controlType": "select",
+      "name": "Reyhaneh Jabbarvand",
+      "uid": "293"
+    },
+    {
+      "affiliation": "Sonar",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ridwan Salihin Shariffdeen",
+      "uid": "294"
+    },
+    {
+      "affiliation": "Meta",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ripon Saha",
+      "uid": "295"
+    },
+    {
+      "affiliation": "University of Nebraska-Lincoln",
+      "checked": false,
+      "controlType": "select",
+      "name": "Robert Dyer",
+      "uid": "296"
+    },
+    {
+      "affiliation": "Gran Sasso Science Institute",
+      "checked": false,
+      "controlType": "select",
+      "name": "Roberto Natella",
+      "uid": "297"
+    },
+    {
+      "affiliation": "Università di Napoli Federico II",
+      "checked": false,
+      "controlType": "select",
+      "name": "Roberto Pietrantuono",
+      "uid": "298"
+    },
+    {
+      "affiliation": "UNIRIO",
+      "checked": false,
+      "controlType": "select",
+      "name": "Rodrigo Santos",
+      "uid": "299"
+    },
+    {
+      "affiliation": "CNRS, LaBRI, University of Bordeaux",
+      "checked": false,
+      "controlType": "select",
+      "name": "Romain Robbes",
+      "uid": "300"
+    },
+    {
+      "affiliation": "Xiamen University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Rongxin Wu",
+      "uid": "301"
+    },
+    {
+      "affiliation": "University of Calgary",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ronnie de Souza Santos",
+      "uid": "302"
+    },
+    {
+      "affiliation": "Università della Svizzera italiana",
+      "checked": false,
+      "controlType": "select",
+      "name": "Rosalia Tufano",
+      "uid": "303"
+    },
+    {
+      "affiliation": "University of North Carolina at Charlotte",
+      "checked": false,
+      "controlType": "select",
+      "name": "Rrezarta Krasniqi",
+      "uid": "304"
+    },
+    {
+      "affiliation": "Carnegie Mellon University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ruben Martins",
+      "uid": "305"
+    },
+    {
+      "affiliation": "National University of Singapore",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ruijie Meng",
+      "uid": "5540"
+    },
+    {
+      "affiliation": "Data61, CSIRO",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ruoxi Sun",
+      "uid": "307"
+    },
+    {
+      "affiliation": "University of Bristol",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ruzanna Chitchyan",
+      "uid": "308"
+    },
+    {
+      "affiliation": "University of Southern California",
+      "checked": false,
+      "controlType": "select",
+      "name": "Saad Shafiq",
+      "uid": "309"
+    },
+    {
+      "affiliation": "University of Illinois Chicago",
+      "checked": false,
+      "controlType": "select",
+      "name": "Saeid Tizpaz-Niari",
+      "uid": "310"
+    },
+    {
+      "affiliation": "Microsoft Research",
+      "checked": false,
+      "controlType": "select",
+      "name": "Saikat Chakraborty",
+      "uid": "553"
+    },
+    {
+      "affiliation": "Cornell University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Saikat Dutta",
+      "uid": "311"
+    },
+    {
+      "affiliation": "UC Irvine",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sam Malek",
+      "uid": "487"
+    },
+    {
+      "affiliation": "University of Virginia",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sarah Elder",
+      "uid": "312"
+    },
+    {
+      "affiliation": "Otto-von-Guericke University Magdeburg",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sebastian Nielebock",
+      "uid": "313"
+    },
+    {
+      "affiliation": "Universidad de Buenos Aires and Imperial College London",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sebastian Uchitel",
+      "uid": "314"
+    },
+    {
+      "affiliation": "University of Bern",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sebastiano Panichella",
+      "uid": "315"
+    },
+    {
+      "affiliation": "CEA LIST, University Paris-Saclay",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sébastien Bardin",
+      "uid": "316"
+    },
+    {
+      "affiliation": "National University of Defense Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shanshan Li",
+      "uid": "319"
+    },
+    {
+      "affiliation": "Central University of Finance and Economics",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shaohua Wang",
+      "uid": "320"
+    },
+    {
+      "affiliation": "East China Norm University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shaoying Liu",
+      "uid": "322"
+    },
+    {
+      "affiliation": "Simula Research Laboratory",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shaukat Ali",
+      "uid": "323"
+    },
+    {
+      "affiliation": "Technical University of Munich",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shengcheng Yu",
+      "uid": "324"
+    },
+    {
+      "affiliation": "Nankai University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shenglin Zhang",
+      "uid": "325"
+    },
+    {
+      "affiliation": "HKUST",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shing-Chi Cheung",
+      "uid": "485"
+    },
+    {
+      "affiliation": "Institute of Science Tokyo",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shinpei Hayashi",
+      "uid": "327"
+    },
+    {
+      "affiliation": "University of Ottawa",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shiva Nejati",
+      "uid": "486"
+    },
+    {
+      "affiliation": "The University of Texas at Dallas",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shiyi Wei",
+      "uid": "328"
+    },
+    {
+      "affiliation": "IIT Gandhinagar",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shouvick Mondal",
+      "uid": "329"
+    },
+    {
+      "affiliation": "The Chinese University of Hong Kong",
+      "checked": false,
+      "controlType": "select",
+      "name": "Shuqing Li",
+      "uid": "561"
+    },
+    {
+      "affiliation": "Dalhousie University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sigma Jahan",
+      "uid": "333"
+    },
+    {
+      "affiliation": "Columbia University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Simin Chen",
+      "uid": "334"
+    },
+    {
+      "affiliation": "University of Molise",
+      "checked": false,
+      "controlType": "select",
+      "name": "Simone Scalabrino",
+      "uid": "335"
+    },
+    {
+      "affiliation": "Cyprus University of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Simos Gerasimou",
+      "uid": "336"
+    },
+    {
+      "affiliation": "Universidad Politecnica de Madrid",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sira Vegas",
+      "uid": "337"
+    },
+    {
+      "affiliation": "North Carolina State University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sivana Hamer",
+      "uid": "338"
+    },
+    {
+      "affiliation": "Amazon Web Services",
+      "checked": false,
+      "controlType": "select",
+      "name": "Siwei Cui",
+      "uid": "339"
+    },
+    {
+      "affiliation": "York University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Song Wang",
+      "uid": "340"
+    },
+    {
+      "affiliation": "Florida State University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sonia Haiduc",
+      "uid": "341"
+    },
+    {
+      "affiliation": "Technical University of Munich",
+      "checked": false,
+      "controlType": "select",
+      "name": "Stefan Wagner",
+      "uid": "342"
+    },
+    {
+      "affiliation": "Polytechnic Institute of Paris",
+      "checked": false,
+      "controlType": "select",
+      "name": "Stefano Zacchiroli",
+      "uid": "343"
+    },
+    {
+      "affiliation": "University of Passau",
+      "checked": false,
+      "controlType": "select",
+      "name": "Steffen Herbold",
+      "uid": "344"
+    },
+    {
+      "affiliation": "Fraunhofer SIT; ATHENE",
+      "checked": false,
+      "controlType": "select",
+      "name": "Steven Arzt",
+      "uid": "345"
+    },
+    {
+      "affiliation": "University of Missouri - Kansas City",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sudipta Chattopadhyay",
+      "uid": "346"
+    },
+    {
+      "affiliation": "KAIST",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sukyoung Ryu",
+      "uid": "484"
+    },
+    {
+      "affiliation": "National University of Singapore",
+      "checked": false,
+      "controlType": "select",
+      "name": "Sungmin Kang",
+      "uid": "347"
+    },
+    {
+      "affiliation": "UC Santa Barbara",
+      "checked": false,
+      "controlType": "select",
+      "name": "Suyue Guo",
+      "uid": "348"
+    },
+    {
+      "affiliation": "University of Birmingham",
+      "checked": false,
+      "controlType": "select",
+      "name": "Tao Chen",
+      "uid": "349"
+    },
+    {
+      "affiliation": "University of Zurich",
+      "checked": false,
+      "controlType": "select",
+      "name": "Tarek Alakmeh",
+      "uid": "351"
+    },
+    {
+      "affiliation": "Federal University of Rio Grande do Norte",
+      "checked": false,
+      "controlType": "select",
+      "name": "Thais Batista",
+      "uid": "353"
+    },
+    {
+      "affiliation": "University of Alabama at Birmingham",
+      "checked": false,
+      "controlType": "select",
+      "name": "Thomas Gilray",
+      "uid": "355"
+    },
+    {
+      "affiliation": "Humboldt-Universität zu Berlin",
+      "checked": false,
+      "controlType": "select",
+      "name": "Thomas Vogel",
+      "uid": "356"
+    },
+    {
+      "affiliation": "University of Bern",
+      "checked": false,
+      "controlType": "select",
+      "name": "Timo Kehrer",
+      "uid": "358"
+    },
+    {
+      "affiliation": "East China Normal University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ting Su",
+      "uid": "359"
+    },
+    {
+      "affiliation": "The University of Melbourne",
+      "checked": false,
+      "controlType": "select",
+      "name": "Tingting Bi",
+      "uid": "361"
+    },
+    {
+      "affiliation": "Politecnico di Torino",
+      "checked": false,
+      "controlType": "select",
+      "name": "Tommaso Fulcini",
+      "uid": "363"
+    },
+    {
+      "affiliation": "Norwegian University of Science and Technology, SimulaMet...",
+      "checked": false,
+      "controlType": "select",
+      "name": "Torgeir Dingsøyr",
+      "uid": "364"
+    },
+    {
+      "affiliation": "IBM",
+      "checked": false,
+      "controlType": "select",
+      "name": "Toufique Ahmed",
+      "uid": "365"
+    },
+    {
+      "affiliation": "Carnegie Mellon University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Travis Breaux",
+      "uid": "366"
+    },
+    {
+      "affiliation": "Adelaide University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Triet Huynh Minh Le",
+      "uid": "367"
+    },
+    {
+      "affiliation": "Concordia University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Tse-Hsun (Peter) Chen",
+      "uid": "368"
+    },
+    {
+      "affiliation": "University of Florida",
+      "checked": false,
+      "controlType": "select",
+      "name": "Tuba Yavuz",
+      "uid": "369"
+    },
+    {
+      "affiliation": "Gran Sasso Science Institute",
+      "checked": false,
+      "controlType": "select",
+      "name": "Valeria Pontillo",
+      "uid": "370"
+    },
+    {
+      "affiliation": "University of Auckland",
+      "checked": false,
+      "controlType": "select",
+      "name": "Valerio Terragni",
+      "uid": "371"
+    },
+    {
+      "affiliation": "University of Luxembourg",
+      "checked": false,
+      "controlType": "select",
+      "name": "Van-Hoang Le",
+      "uid": "372"
+    },
+    {
+      "affiliation": "University of Melbourne",
+      "checked": false,
+      "controlType": "select",
+      "name": "Van-Thuan Pham",
+      "uid": "373"
+    },
+    {
+      "affiliation": "University of Groningen",
+      "checked": false,
+      "controlType": "select",
+      "name": "Vasilios Andrikopoulos",
+      "uid": "374"
+    },
+    {
+      "affiliation": "University of Southampton",
+      "checked": false,
+      "controlType": "select",
+      "name": "Victoria Jackson",
+      "uid": "375"
+    },
+    {
+      "affiliation": "University of Pisa",
+      "checked": false,
+      "controlType": "select",
+      "name": "Vincenzo Gervasi",
+      "uid": "377"
+    },
+    {
+      "affiliation": "University of Udine",
+      "checked": false,
+      "controlType": "select",
+      "name": "Vincenzo Riccio",
+      "uid": "378"
+    },
+    {
+      "affiliation": "JetBrains Research",
+      "checked": false,
+      "controlType": "select",
+      "name": "Vladimir Kovalenko",
+      "uid": "379"
+    },
+    {
+      "affiliation": "UT Dallas",
+      "checked": false,
+      "controlType": "select",
+      "name": "Wei Yang",
+      "uid": "381"
+    },
+    {
+      "affiliation": "University of Waterloo",
+      "checked": false,
+      "controlType": "select",
+      "name": "Weiyi Shang",
+      "uid": "383"
+    },
+    {
+      "affiliation": "Institute of Software, Chinese Academy of Sciences;...",
+      "checked": false,
+      "controlType": "select",
+      "name": "Wensheng Dou",
+      "uid": "384"
+    },
+    {
+      "affiliation": "University of Georgia",
+      "checked": false,
+      "controlType": "select",
+      "name": "Wenwen Wang",
+      "uid": "385"
+    },
+    {
+      "affiliation": "University of Virgina",
+      "checked": false,
+      "controlType": "select",
+      "name": "Wenxi Wang",
+      "uid": "386"
+    },
+    {
+      "affiliation": "Socket",
+      "checked": false,
+      "controlType": "select",
+      "name": "Wenxin Jiang",
+      "uid": "387"
+    },
+    {
+      "affiliation": "Xi'an Jiaotong University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Wuxia Jin",
+      "uid": "388"
+    },
+    {
+      "affiliation": "Macquarie University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Xi Zheng",
+      "uid": "389"
+    },
+    {
+      "affiliation": "Purdue University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Xiangyu Zhang",
+      "uid": "390"
+    },
+    {
+      "affiliation": "Macquarie University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Xiao Cheng",
+      "uid": "391"
+    },
+    {
+      "affiliation": "School of Information Technology, Deakin University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Xiao Liu",
+      "uid": "392"
+    },
+    {
+      "affiliation": "Shanghai Jiao Tong University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Xiaodong Gu",
+      "uid": "394"
+    },
+    {
+      "affiliation": "Nanjing University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Xiaoxing Ma",
+      "uid": "396"
+    },
+    {
+      "affiliation": "The University of Texas at San Antonio",
+      "checked": false,
+      "controlType": "select",
+      "name": "Xiaoyin Wang",
+      "uid": "398"
+    },
+    {
+      "affiliation": "WuHan University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Xiaoyuan Xie",
+      "uid": "400"
+    },
+    {
+      "affiliation": "Fudan University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Xin Peng",
+      "uid": "402"
+    },
+    {
+      "affiliation": "Data61, CSIRO",
+      "checked": false,
+      "controlType": "select",
+      "name": "Xiwei (Sherry) Xu",
+      "uid": "407"
+    },
+    {
+      "affiliation": "Arizona State University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Xusheng Xiao",
+      "uid": "408"
+    },
+    {
+      "affiliation": "Harbin Institute of Technology, Shenzhen",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yakun Zhang",
+      "uid": "410"
+    },
+    {
+      "affiliation": "Institute of Software, Chinese Academy of Sciences",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yan Cai",
+      "uid": "411"
+    },
+    {
+      "affiliation": "Sun Yat-sen University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yan XIAO",
+      "uid": "413"
+    },
+    {
+      "affiliation": "Nanjing University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yang Feng",
+      "uid": "414"
+    },
+    {
+      "affiliation": "Columbia University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yangruibo Ding",
+      "uid": "415"
+    },
+    {
+      "affiliation": "Microsoft Research, Asia",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yanjie Gao",
+      "uid": "416"
+    },
+    {
+      "affiliation": "Tianjin University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yanjie Jiang",
+      "uid": "417"
+    },
+    {
+      "affiliation": "Sun Yat-sen University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yanlin Wang",
+      "uid": "419"
+    },
+    {
+      "affiliation": "Ruhr University Bochum",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yannic Noller",
+      "uid": "420"
+    },
+    {
+      "affiliation": "The University of Western Australia",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yanqi Su",
+      "uid": "421"
+    },
+    {
+      "affiliation": "Nanjing University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yanyan Jiang",
+      "uid": "422"
+    },
+    {
+      "affiliation": "JetBrains Research",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yaroslav Golubev",
+      "uid": "423"
+    },
+    {
+      "affiliation": "National University of Singapore",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yedi Zhang",
+      "uid": "425"
+    },
+    {
+      "affiliation": "Griffith University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yi Liu",
+      "uid": "428"
+    },
+    {
+      "affiliation": "The Open University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yijun Yu",
+      "uid": "429"
+    },
+    {
+      "affiliation": "Rochester Institute of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yiming Tang",
+      "uid": "430"
+    },
+    {
+      "affiliation": "Northeatern University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Ying Wang",
+      "uid": "431"
+    },
+    {
+      "affiliation": "Peking University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yingfei Xiong",
+      "uid": "432"
+    },
+    {
+      "affiliation": "Nanjing University of Science and Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yinghua Li",
+      "uid": "503"
+    },
+    {
+      "affiliation": "MBZUAI & University of Manchester",
+      "checked": false,
+      "controlType": "select",
+      "name": "Youcheng Sun",
+      "uid": "436"
+    },
+    {
+      "affiliation": "Microsoft",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yu Kang",
+      "uid": "437"
+    },
+    {
+      "affiliation": "Zhongguancun Laboratory",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yuan Li",
+      "uid": "438"
+    },
+    {
+      "affiliation": "Tsinghua University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yuanyuan Yuan",
+      "uid": "440"
+    },
+    {
+      "affiliation": "Pengcheng Laboratory",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yue Yu",
+      "uid": "441"
+    },
+    {
+      "affiliation": "University of New South Wales",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yulei Sui",
+      "uid": "442"
+    },
+    {
+      "affiliation": "Shanghai Jiao Tong University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yun Lin",
+      "uid": "443"
+    },
+    {
+      "affiliation": "The Chinese University of Hong Kong",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yun Peng",
+      "uid": "444"
+    },
+    {
+      "affiliation": "University of Glasgow, United Kingdom",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yutian Tang",
+      "uid": "445"
+    },
+    {
+      "affiliation": "Beijing Institute of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Yuxia Zhang",
+      "uid": "446"
+    },
+    {
+      "affiliation": "Institute of Software, Chinese Academy of Sciences",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zeyu Sun",
+      "uid": "447"
+    },
+    {
+      "affiliation": "Rochester Institute of Technology",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhe Yu",
+      "uid": "449"
+    },
+    {
+      "affiliation": "College of Computer Science and Technology, National...",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhenbang Chen",
+      "uid": "450"
+    },
+    {
+      "affiliation": "York University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhenhao Li",
+      "uid": "451"
+    },
+    {
+      "affiliation": "The University of Electro-Communications",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhenjiang Zhao",
+      "uid": "452"
+    },
+    {
+      "affiliation": "Tsinghua University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhenpeng Chen",
+      "uid": "453"
+    },
+    {
+      "affiliation": "Kyushu University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhenya Zhang",
+      "uid": "454"
+    },
+    {
+      "affiliation": "Guangxi Normal University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhi Li",
+      "uid": "457"
+    },
+    {
+      "affiliation": "Concordia University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhijie Wang",
+      "uid": "458"
+    },
+    {
+      "affiliation": "Zhejiang University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhipeng Xue",
+      "uid": "460"
+    },
+    {
+      "affiliation": "Nanjing University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhiqiang Zuo",
+      "uid": "461"
+    },
+    {
+      "affiliation": "Microsoft",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhiyu Fan",
+      "uid": "462"
+    },
+    {
+      "affiliation": "Sun Yat-sen University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhuangbin Chen",
+      "uid": "466"
+    },
+    {
+      "affiliation": "Columbia University",
+      "checked": false,
+      "controlType": "select",
+      "name": "Zhuo Zhang",
+      "uid": "467"
+    }
+  ],
+  "title": "#340 - ICSE 2027",
+  "url": "https://icse2027.hotcrp.com/paper/340"
+}

@@ -1,0 +1,330 @@
+#hch-panel {
+  border: 1px solid #c7d3e0;
+  border-radius: 8px;
+  background: #f7fafc;
+  color: #182230;
+  margin: 12px 0;
+  padding: 12px;
+  box-shadow: 0 1px 2px rgb(15 23 42 / 8%);
+  font: 13px/1.45 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#hch-panel .hch-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+#hch-panel strong {
+  font-weight: 650;
+}
+
+#hch-panel [data-role="status"] {
+  margin-left: 8px;
+  color: #516173;
+  font-size: 12px;
+}
+
+#hch-panel .hch-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+#hch-panel button {
+  appearance: none;
+  border: 1px solid #9fb0c3;
+  border-radius: 6px;
+  background: #fff;
+  color: #182230;
+  cursor: pointer;
+  font: 12px/1.2 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  padding: 6px 9px;
+}
+
+#hch-panel button:first-child {
+  background: #175cd3;
+  border-color: #175cd3;
+  color: #fff;
+}
+
+#hch-panel button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+#hch-panel .hch-summary,
+#hch-panel .hch-counts {
+  color: #516173;
+  margin-top: 8px;
+}
+
+#hch-panel .hch-manual {
+  border-top: 1px solid #d7dee8;
+  margin-top: 10px;
+  padding-top: 8px;
+}
+
+#hch-panel .hch-manual summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#hch-panel .hch-manual textarea {
+  border: 1px solid #c7d3e0;
+  border-radius: 6px;
+  box-sizing: border-box;
+  color: #182230;
+  display: block;
+  font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  margin-top: 8px;
+  max-width: 100%;
+  min-height: 76px;
+  padding: 7px 8px;
+  resize: vertical;
+  width: 100%;
+}
+
+#hch-panel .hch-manual-actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 7px;
+}
+
+#hch-panel .hch-manual-actions span {
+  color: #667085;
+  font-size: 12px;
+}
+
+#hch-panel .hch-results {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+#hch-panel .hch-log {
+  background: #0f172a;
+  border-radius: 6px;
+  color: #dbeafe;
+  font: 11px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  margin-top: 8px;
+  max-height: 150px;
+  overflow: auto;
+  padding: 7px 8px;
+}
+
+#hch-panel .hch-log-row {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 62px minmax(0, 1fr);
+}
+
+#hch-panel .hch-log-time {
+  color: #93c5fd;
+}
+
+#hch-panel .hch-log-body {
+  overflow-wrap: anywhere;
+}
+
+#hch-panel .hch-match {
+  border: 1px solid #d7dee8;
+  border-radius: 8px;
+  background: #fff;
+  padding: 9px;
+}
+
+#hch-panel .hch-match.hch-auto {
+  border-color: #84caff;
+  background: #f5fbff;
+}
+
+#hch-panel .hch-match-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+#hch-panel .hch-match-meta {
+  align-items: center;
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+#hch-panel .hch-inline-evidence {
+  border: 1px solid #84caff;
+  border-radius: 999px;
+  background: #eff8ff;
+  color: #175cd3;
+  cursor: pointer;
+  font-size: 11px;
+  line-height: 1;
+  padding: 4px 7px;
+  white-space: nowrap;
+}
+
+#hch-panel .hch-inline-evidence:focus {
+  outline: 2px solid #175cd3;
+  outline-offset: 2px;
+}
+
+#hch-panel ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+#hch-panel li + li {
+  margin-top: 3px;
+}
+
+#hch-panel a {
+  color: #175cd3;
+  text-decoration: none;
+}
+
+#hch-panel a:hover {
+  text-decoration: underline;
+}
+
+#hch-panel .hch-reason-detail,
+#hch-panel .hch-scholar-links {
+  color: #667085;
+}
+
+#hch-panel .hch-scholar-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+  font-size: 12px;
+}
+
+#hch-panel .hch-error {
+  border: 1px solid #fda29b;
+  border-radius: 6px;
+  background: #fffbfa;
+  color: #b42318;
+  padding: 8px;
+}
+
+#hch-panel .hch-warnings {
+  color: #684b13;
+}
+
+#hch-panel .hch-empty {
+  margin: 0;
+  color: #667085;
+}
+
+.hch-row-mark {
+  outline: 2px solid #84caff;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.hch-row-checked {
+  background: #eff8ff;
+}
+
+.hch-row-candidate {
+  background: #f8fafc;
+}
+
+.hch-badge {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+  border: 1px solid #84caff;
+  border-radius: 999px;
+  background: #eff8ff;
+  color: #175cd3;
+  cursor: pointer;
+  font-size: 11px;
+  line-height: 1;
+  padding: 3px 6px;
+  vertical-align: middle;
+}
+
+.hch-badge:focus {
+  outline: 2px solid #175cd3;
+  outline-offset: 2px;
+}
+
+.hch-evidence-popover {
+  background: #fff;
+  border: 1px solid #b8c7d8;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgb(15 23 42 / 18%);
+  color: #182230;
+  font: 12px/1.35 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  max-width: min(460px, 72vw);
+  min-width: 280px;
+  position: fixed;
+  white-space: normal;
+  z-index: 99999;
+}
+
+.hch-evidence-popover[hidden] {
+  display: none;
+}
+
+.hch-evidence-card {
+  display: grid;
+  gap: 7px;
+  max-height: min(460px, 82vh);
+  overflow: auto;
+  padding: 10px;
+}
+
+.hch-evidence-title {
+  font-weight: 650;
+}
+
+.hch-evidence-summary,
+.hch-evidence-more {
+  color: #667085;
+  font-size: 11px;
+}
+
+.hch-evidence-list,
+.hch-evidence-item {
+  display: grid;
+  gap: 4px;
+}
+
+.hch-evidence-item + .hch-evidence-item {
+  border-top: 1px solid #e4e9f0;
+  padding-top: 7px;
+}
+
+.hch-evidence-source,
+.hch-evidence-detail {
+  color: #667085;
+  font-size: 11px;
+}
+
+.hch-evidence-paper {
+  font-weight: 600;
+}
+
+.hch-evidence-links {
+  border-top: 1px solid #e4e9f0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 7px;
+}
+
+.hch-evidence-popover a {
+  color: #175cd3;
+  text-decoration: none;
+}
+
+.hch-evidence-popover a:hover {
+  text-decoration: underline;
+}

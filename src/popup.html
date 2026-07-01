@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HotCRP conflicts</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>HotCRP 外部冲突</h1>
+    <label>
+      <span>近几年论文</span>
+      <input name="yearsBack" type="number" min="1" max="20" step="1">
+    </label>
+    <label>
+      <span>每位作者最多论文数</span>
+      <input name="maxPapersPerAuthor" type="number" min="5" max="200" step="5">
+    </label>
+    <label>
+      <span>自动勾选阈值</span>
+      <input name="confidenceToCheck" type="number" min="0.5" max="0.99" step="0.01">
+    </label>
+    <label>
+      <span>同时查询作者数</span>
+      <input name="authorConcurrency" type="number" min="1" max="6" step="1">
+    </label>
+    <label>
+      <span>Semantic Scholar API key（手动开启时可减少 429）</span>
+      <input name="semanticScholarApiKey" type="password" autocomplete="off" placeholder="x-api-key">
+    </label>
+    <p class="hint">扫描只会标记候选；回到 HotCRP 页面确认后才会勾选。</p>
+    <fieldset>
+      <legend>数据源</legend>
+      <label class="check"><input name="semanticScholar" type="checkbox">Semantic Scholar（默认关闭）</label>
+      <label class="check"><input name="dblp" type="checkbox">DBLP</label>
+      <label class="check"><input name="dblpAuthorSearch" type="checkbox">DBLP 单作者深查（较慢，仅候选）</label>
+      <label class="check"><input name="openAlex" type="checkbox">OpenAlex</label>
+      <label class="check"><input name="googleScholarLinks" type="checkbox">Google Scholar 核验链接</label>
+    </fieldset>
+    <p id="status" role="status"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

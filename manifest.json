@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "HotCRP External Conflict Helper",
+  "version": "0.1.1",
+  "description": "Detects likely HotCRP PC conflicts from external scholarly databases and checks matching conflict boxes.",
+  "action": {
+    "default_title": "HotCRP conflicts",
+    "default_popup": "src/popup.html"
+  },
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "https://api.semanticscholar.org/*",
+    "https://api.openalex.org/*",
+    "https://dblp.org/*",
+    "https://dblp.uni-trier.de/*"
+  ],
+  "permissions": ["storage", "clipboardWrite"]
+}
